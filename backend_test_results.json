@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total_tests": 8,
+    "passed_tests": 8,
+    "success_rate": 1.0,
+    "timestamp": "2025-11-22T15:12:36.775780"
+  },
+  "detailed_results": [
+    {
+      "test_name": "Root endpoint message",
+      "success": true,
+      "details": "Correct message: Fake News Detector API is running",
+      "timestamp": "2025-11-22T15:12:33.438303"
+    },
+    {
+      "test_name": "Predict endpoint - valid input",
+      "success": true,
+      "details": "Label: Real, Confidence: 1.00",
+      "timestamp": "2025-11-22T15:12:35.239747"
+    },
+    {
+      "test_name": "Predict validation - empty text",
+      "success": true,
+      "details": "Correctly rejected empty text",
+      "timestamp": "2025-11-22T15:12:35.310461"
+    },
+    {
+      "test_name": "Predict validation - short text",
+      "success": true,
+      "details": "Correctly rejected short text",
+      "timestamp": "2025-11-22T15:12:35.359503"
+    },
+    {
+      "test_name": "History endpoint - structure",
+      "success": true,
+      "details": "Returned 1 items",
+      "timestamp": "2025-11-22T15:12:35.431588"
+    },
+    {
+      "test_name": "History endpoint - item structure",
+      "success": true,
+      "details": "All required fields present",
+      "timestamp": "2025-11-22T15:12:35.431619"
+    },
+    {
+      "test_name": "History endpoint - limit parameter",
+      "success": true,
+      "details": "Returned 1 items (\u22645)",
+      "timestamp": "2025-11-22T15:12:35.473893"
+    },
+    {
+      "test_name": "Integration flow - predict to history",
+      "success": true,
+      "details": "Prediction stored and retrieved successfully",
+      "timestamp": "2025-11-22T15:12:36.774239"
+    }
+  ]
+}
